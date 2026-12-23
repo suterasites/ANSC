@@ -12,13 +12,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="hqpaU3btgELloPSzB0ue7ehK5eU19DSoQxhoGgrfSqs" />
-    <title>Altona North Soccer Club - Est. 1975 | Brooklyn, Melbourne</title>
-    <meta name="description" content="Altona North Soccer Club - a family-oriented football club based in Brooklyn, Melbourne since 1975. FV State League 2. Senior and junior programs. Join ANSC today.">
+    <title>Altona North Soccer Club | Juniors &amp; Seniors, Est. 1975</title>
+    <meta name="description" content="Altona North Soccer Club, five kilometres from Altona. Juniors from U7, three senior men's squads, two home grounds. 2027 junior EOIs now open.">
     <link rel="preload" as="image" href="Assets/Hero%20Images/Pitch-sm.jpg" fetchpriority="high" media="(max-width: 767px)">
     <link rel="preload" as="image" href="Assets/Hero%20Images/Pitch.jpg" fetchpriority="high" media="(min-width: 768px)">
     <link rel="canonical" href="https://www.altonanorthsc.com.au/">
-    <meta property="og:title" content="Altona North Soccer Club - Est. 1975 | Brooklyn, Melbourne">
-    <meta property="og:description" content="Family-oriented football club in Melbourne's west since 1975. FV State League 2. Senior and junior programs for all ages. Join ANSC.">
+    <meta property="og:title" content="Altona North Soccer Club | Juniors &amp; Seniors, Est. 1975">
+    <meta property="og:description" content="Altona North Soccer Club, five kilometres from Altona. Juniors from U7, three senior men's squads, two home grounds. 2027 junior EOIs now open.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.altonanorthsc.com.au/">
     <meta property="og:site_name" content="Altona North Soccer Club">
@@ -28,8 +28,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Altona North Soccer Club crest">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Altona North Soccer Club - Est. 1975 | Brooklyn, Melbourne">
-    <meta name="twitter:description" content="Family-oriented football club in Melbourne's west since 1975. FV State League 2. Senior and junior programs for all ages. Join ANSC.">
+    <meta name="twitter:title" content="Altona North Soccer Club | Juniors &amp; Seniors, Est. 1975">
+    <meta name="twitter:description" content="Altona North Soccer Club, five kilometres from Altona. Juniors from U7, three senior men's squads, two home grounds. 2027 junior EOIs now open.">
     <meta name="twitter:image" content="https://www.altonanorthsc.com.au/Assets/Logo.png">
     <meta name="geo.region" content="AU-VIC">
     <meta name="geo.placename" content="Brooklyn, Melbourne">
@@ -517,7 +517,7 @@
             font: 400 clamp(2.75rem, 1.6rem + 1.9vw, 3.25rem)/0.98 var(--serif);
             letter-spacing: -0.012em;
         }
-        .hero__title em { font-style: italic; }
+        .hero__title em { font-style: italic; display: inline-block; }
         .hero__tagline {
             margin: 14px 0 0;
             font: 400 15px/1.6 var(--sans);
@@ -996,6 +996,75 @@
             .program + .program { border-top: 0; border-left: 1px solid var(--hair); }
         }
 
+        /* ---------- Grounds (where we play, how to join) ---------- */
+        .grounds {
+            --ink: var(--navy-950);
+            --muted: rgba(35, 38, 80, 0.62);
+            --line: rgba(35, 38, 80, 0.16);
+            background: var(--white);
+            color: var(--ink);
+            padding: clamp(64px, 9vw, 144px) var(--gutter);
+        }
+        .grounds__inner { max-width: 1600px; margin: 0 auto; }
+        .grounds__head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+        .grounds__title {
+            margin: 16px 0 0;
+            font: 400 clamp(2.5rem, 1.6rem + 2.2vw, 4rem)/1.02 var(--serif);
+            letter-spacing: -0.012em;
+        }
+        .grounds__title em { font-style: italic; color: var(--red); }
+        .grounds__intro {
+            max-width: 52ch;
+            margin: 0;
+            font: 400 16px/1.75 var(--sans);
+            color: rgba(35, 38, 80, 0.74);
+        }
+        .grounds__pair {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            margin-top: clamp(40px, 5vw, 72px);
+            border-top: 2px solid var(--ink);
+        }
+        .ground { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(28px, 3vw, 44px) 0; }
+        .ground + .ground { border-top: 1px solid var(--line); }
+        .ground__name {
+            margin: 14px 0 0;
+            font: 400 clamp(2rem, 1.4rem + 1.6vw, 3rem)/1.05 var(--serif);
+            letter-spacing: -0.01em;
+        }
+        .ground__text {
+            max-width: 46ch;
+            margin: 14px 0 24px;
+            font: 400 16px/1.75 var(--sans);
+            color: rgba(35, 38, 80, 0.74);
+        }
+        .ground .uline { margin-top: auto; }
+        .joinrow {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 10px;
+            padding: clamp(22px, 2.2vw, 30px) 0;
+            border-top: 1px solid var(--line);
+        }
+        .joinrow:last-child { border-bottom: 1px solid var(--line); }
+        .joinrow__who { margin: 0; font: italic 400 28px/1.1 var(--serif); }
+        .joinrow__text { max-width: 62ch; margin: 0; font: 400 16px/1.7 var(--sans); color: rgba(35, 38, 80, 0.74); }
+        .grounds .uline { justify-self: start; color: var(--ink); }
+        .joinrow .uline { margin-top: 8px; }
+        .grounds .uline::before, .grounds .uline::after { background: var(--ink); }
+        .grounds .uline--join::before { background: var(--red); }
+        .grounds :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+        @media (min-width: 900px) {
+            .grounds__head { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 var(--gutter); align-items: end; }
+            .grounds__lead { grid-column: 1 / 8; }
+            .grounds__intro { grid-column: 8 / 13; }
+            .grounds__pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+            .ground + .ground { border-top: 0; border-left: 1px solid var(--line); padding-left: clamp(28px, 3.4vw, 56px); }
+            .joinrow { grid-template-columns: minmax(0, 3fr) minmax(0, 6fr) minmax(0, 3fr); gap: 0 var(--gutter); align-items: center; }
+            .joinrow .uline { justify-self: end; margin-top: 0; }
+        }
+
         /* ---------- History ---------- */
         .history {
             --ink: var(--navy-950);
@@ -1311,6 +1380,10 @@
                     "latitude": -37.8232,
                     "longitude": 144.8489
                 },
+                "location": [
+                  { "@type": "Place", "name": "D.N. Duane Reserve", "address": { "@type": "PostalAddress", "streetAddress": "Primula Avenue", "addressLocality": "Brooklyn", "addressRegion": "VIC", "postalCode": "3012", "addressCountry": "AU" } },
+                  { "@type": "Place", "name": "AB Shaw Reserve", "address": { "@type": "PostalAddress", "addressLocality": "Laverton", "addressRegion": "VIC", "addressCountry": "AU" } }
+                ],
                 "memberOf": {
                     "@type": "SportsOrganization",
                     "name": "Football Victoria"
@@ -1618,8 +1691,8 @@
 
         <!-- Hero Content -->
         <div class="hero__content">
-            <h1 class="hero__title rise rise-1">Altona North <em>SC</em></h1>
-            <p class="hero__tagline rise rise-2">A community club in Melbourne's Inner West since 1975</p>
+            <h1 class="hero__title rise rise-1">Altona North <em>Soccer Club</em></h1>
+            <p class="hero__tagline rise rise-2">Community soccer for juniors and seniors in Melbourne's inner west since 1975</p>
             <div class="hero__ctas rise rise-3">
                 <a href="get-involved.html#contact" class="uline uline--join">Join the Club</a>
                 <a href="#about" class="uline uline--rule">Learn More</a>
@@ -1832,6 +1905,54 @@
         </article>
     </section>
 
+    <!-- Where we play and how to join -->
+    <section id="grounds" class="grounds" aria-labelledby="grounds-title">
+        <div class="grounds__inner">
+            <div class="grounds__head reveal">
+                <div class="grounds__lead">
+                    <p class="eyebrow">Where We Play</p>
+                    <h2 id="grounds-title" class="grounds__title">Soccer near Altona,<br><em>on two home grounds</em></h2>
+                </div>
+                <p class="grounds__intro">
+                    More than one soccer club carries the Altona name. We are the one at Duane Reserve in Brooklyn, just over the border from Altona North and about five kilometres from Altona itself. Juniors play out of Laverton, next door to Altona Meadows.
+                </p>
+            </div>
+
+            <div class="grounds__pair reveal">
+                <div class="ground">
+                    <p class="eyebrow">Brooklyn</p>
+                    <h3 class="ground__name">D.N. Duane Reserve</h3>
+                    <p class="ground__text">Primula Avenue, Brooklyn VIC 3012. Home of the Senior Men's side and the Reserves. Home games are on Saturday afternoons, Reserves first and the Seniors straight after.</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=D.N.+Duane+Reserve%2C+Primula+Avenue%2C+Brooklyn+VIC+3012" target="_blank" rel="noopener" class="uline uline--rule" aria-label="Get directions to D.N. Duane Reserve">Get Directions</a>
+                </div>
+                <div class="ground">
+                    <p class="eyebrow">Laverton</p>
+                    <h3 class="ground__name">AB Shaw Reserve</h3>
+                    <p class="ground__text">Home of the MiniRoos, the Juniors and the Metro side. Sunday is the day here: kids in the morning, Metro in the afternoon.</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=AB+Shaw+Reserve%2C+Laverton+VIC" target="_blank" rel="noopener" class="uline uline--rule" aria-label="Get directions to AB Shaw Reserve">Get Directions</a>
+                </div>
+            </div>
+
+            <div class="grounds__join reveal">
+                <div class="joinrow">
+                    <h3 class="joinrow__who">Joining as a junior</h3>
+                    <p class="joinrow__text">Born between 2014 and 2020? Lodge a 2027 expression of interest. Spots are limited, entry is by invitation, and goalkeepers are especially wanted.</p>
+                    <a href="junior-football.html#eoi-2027" class="uline uline--join">2027 Junior EOI</a>
+                </div>
+                <div class="joinrow">
+                    <h3 class="joinrow__who">Joining as a senior</h3>
+                    <p class="joinrow__text">Three men's squads: State League 2, Reserves and Metro. Tell us where you have played and we will point you to the right coach.</p>
+                    <a href="senior-football.html#senior-trial" class="uline uline--join">Ask About a Trial</a>
+                </div>
+                <div class="joinrow">
+                    <h3 class="joinrow__who">Not a player</h3>
+                    <p class="joinrow__text">Social members, sponsors, and hands for the canteen and match days all keep this club going. The committee would love to hear from you.</p>
+                    <a href="get-involved.html" class="uline uline--join">Get Involved</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- History Section -->
     <section id="history" class="history">
         <div class="history__grid">
@@ -1847,7 +1968,7 @@
                 </p>
 
                 <p class="history__text">
-                    From humble beginnings on the fields of Duane Reserve, the club has grown into a proud competitor in Football Victoria's league structure. Our journey through the ranks - from State League 4 champions in 2020 to State League 3 champions in 2025 - reflects the dedication and passion of everyone who has pulled on the navy blue jersey. The inception of a Junior structure in 2019 stands strong and continues to grow year on year developing our future navy warriors.
+                    From humble beginnings on the fields of Duane Reserve, the club has grown into a proud competitor in Football Victoria's league structure. Our journey through the ranks - from State League 4 champions in 2019 to State League 3 champions in 2025 - reflects the dedication and passion of everyone who has pulled on the navy blue jersey. The inception of a Junior structure in 2019 stands strong and continues to grow year on year developing our future navy warriors.
                 </p>
             </div>
 
